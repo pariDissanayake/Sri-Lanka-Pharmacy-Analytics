@@ -72,5 +72,17 @@ Provides detailed medicine-level information with interactive filters for medici
 - Total Branches: 7
 - Total Medicines: 148
 - Data Period: January 2022 – June 2023
+## Dashboard Preview
 
+### 1. Executive Overview
+![Executive Overview](pharmacy_analytics.png)
+
+### 2. Sales & Regional Performance
+![Sales & Regional Performance](sales&regional.png)
+
+### 3. Medicine Analysis
+![Medicine Analysis](medicine_analysis.png)
+
+### 4. Medicine Details
+![Medicine Details](medicine_details.png)
 
